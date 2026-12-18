@@ -14,11 +14,26 @@ Watch the video tutorials below to learn more about the PEH Data Platform.
 <!-- </video> -->
 <!-- ``` -->
 
-## Registration and Data Validation
+## Login and Data Validation
 
 ```{=html}
 <video controls preload="metadata" style="max-width: 100%; height: auto;">
   <source src="videos/PEH_Registration_Validation.mp4" type="video/mp4">
+  Your browser does not support embedded video. <a href="videos/test.mp4">Download the video</a>.
+</video>
+```
+
+
+## Project Specific Tutorials
+
+### PARC Aligned Studies
+
+#### Data Template 
+
+
+```{=html}
+<video controls preload="metadata" style="max-width: 100%; height: auto;">
+  <source src="videos/PARC_AlignedStudies_data template_20261218.mp4" type="video/mp4">
   Your browser does not support embedded video. <a href="videos/test.mp4">Download the video</a>.
 </video>
 ```
