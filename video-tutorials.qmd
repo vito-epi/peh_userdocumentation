@@ -1,5 +1,6 @@
 ---
 title: "Video tutorials"
+sidebar: false
 ---
 
 Watch the video tutorials below to learn more about the PEH Data Platform.
