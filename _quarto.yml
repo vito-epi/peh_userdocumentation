@@ -3,6 +3,7 @@ project:
   resources:
   - downloads/**
   - user-guide-pdf.pdf
+  - videos/**
 
 website:
   title: "PEH Data Platform – User Guidance"
@@ -28,6 +29,8 @@ website:
       #  text: Getting started
       - href: user-guide/index.qmd
         text: User guide
+      - href: video-tutorials.qmd
+        text: Video tutorials
       - href: pehdata_shiny.qmd
         text: PEH Data Explorer
     right:
